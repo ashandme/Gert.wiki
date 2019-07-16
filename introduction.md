@@ -1,0 +1,1 @@
+Welcome to the Gert wiki! Gert is a game developed in Godot with the GDscript, the game is designed to work on a mobile device. The code is very easy to understand, it is organized in such a way that it can not be confused. The game uses the api of Gles2, since this one does not use the 3d, it is simple 2d platform, in the style of Mario Bros.
